@@ -211,7 +211,6 @@ public partial class MainWindowViewModel : ObservableObject, IDropTarget
     [
         Ids.MiniMap,
         Ids.RegionStatistics,
-        Ids.SearchResults,
         Ids.ErrorList,
     ];
 
