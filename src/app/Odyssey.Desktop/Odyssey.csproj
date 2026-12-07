@@ -32,15 +32,19 @@
       <AvaloniaResource Remove="Assets\full\**" />
     <AvaloniaXaml Remove="Assets\full\**" />
     <AvaloniaXaml Remove="Localization\**" />
+    <AvaloniaXaml Remove="Models\Configuration\**" />
     <AvaloniaXaml Remove="ViewModels\Views\**" />
     <Compile Remove="Assets\full\**" />
     <Compile Remove="Localization\**" />
+    <Compile Remove="Models\Configuration\**" />
     <Compile Remove="ViewModels\Views\**" />
     <EmbeddedResource Remove="Assets\full\**" />
     <EmbeddedResource Remove="Localization\**" />
+    <EmbeddedResource Remove="Models\Configuration\**" />
     <EmbeddedResource Remove="ViewModels\Views\**" />
     <None Remove="Assets\full\**" />
     <None Remove="Localization\**" />
+    <None Remove="Models\Configuration\**" />
     <None Remove="ViewModels\Views\**" />
   </ItemGroup>
 
@@ -124,13 +128,13 @@
 
   <ItemGroup>
     <PackageReference Include="AsyncImageLoader.Avalonia" Version="4.0.0" />
-	<PackageReference Include="Avalonia" Version="12.1.5" />
+	<PackageReference Include="Avalonia" Version="12.2.0" />
 	<PackageReference Include="Avalonia.AvaloniaEdit" Version="12.0.0" />
 	<PackageReference Include="Avalonia.Controls.DataGrid" Version="12.1.2" />
-	<PackageReference Include="Avalonia.Desktop" Version="12.1.5" />
-	<PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.5" />
-	<PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.5" />
-	<PackageReference Include="Avalonia.Themes.Simple" Version="12.1.5" />
+	<PackageReference Include="Avalonia.Desktop" Version="12.2.0" />
+	<PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.0" />
+	<PackageReference Include="Avalonia.Fonts.Inter" Version="12.2.0" />
+	<PackageReference Include="Avalonia.Themes.Simple" Version="12.2.0" />
     <PackageReference Include="AvaloniaEdit.TextMate" Version="12.0.0" />
     <PackageReference Include="AvaloniaEdit.TextMate.Grammars" Version="0.10.12" />
     <PackageReference Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3" />
@@ -142,20 +146,20 @@
     <PackageReference Include="ConfigFactory" Version="0.6.0" />
     <PackageReference Include="ConfigFactory.Avalonia" Version="0.6.0" />
     <PackageReference Include="ConfigFactory.Core" Version="0.6.0" />
-	<PackageReference Include="Dock.Avalonia" Version="12.1.5" />
-	<PackageReference Include="Dock.Avalonia.Diagnostics" Version="12.1.5" />
-	<PackageReference Include="Dock.Avalonia.Themes.Fluent" Version="12.1.5" />
-	<PackageReference Include="Dock.Model.Mvvm" Version="12.1.5" />
-    <PackageReference Include="Dock.Avalonia.Themes.Simple" Version="12.1.5" />
+	<PackageReference Include="Dock.Avalonia" Version="12.2.0" />
+	<PackageReference Include="Dock.Avalonia.Diagnostics" Version="12.2.0" />
+	<PackageReference Include="Dock.Avalonia.Themes.Fluent" Version="12.2.0" />
+	<PackageReference Include="Dock.Model.Mvvm" Version="12.2.0" />
+    <PackageReference Include="Dock.Avalonia.Themes.Simple" Version="12.2.0" />
     <PackageReference Include="Dock.Serializer" Version="11.3.0.12" />
-    <PackageReference Include="LiveMarkdown.Avalonia" Version="2.5.1" />
+    <PackageReference Include="LiveMarkdown.Avalonia" Version="2.8.0" />
     <PackageReference Include="Markdown.Avalonia" Version="12.0.2" />
-    <PackageReference Include="Microsoft.Win32.SystemEvents" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Win32.SystemEvents" Version="11.0.0" />
     <PackageReference Include="Projektanker.Icons.Avalonia" Version="9.6.2" />
     <PackageReference Include="Projektanker.Icons.Avalonia.FontAwesome" Version="9.6.2" />
-    <PackageReference Include="Splat" Version="21.0.0" />
-    <PackageReference Include="Svg.Skia" Version="5.2.3" />
-    <PackageReference Include="Svg.Controls.Skia.Avalonia" Version="12.0.0.17" />
+    <PackageReference Include="Splat" Version="22.0.1" />
+    <PackageReference Include="Svg.Skia" Version="5.2.4" />
+    <PackageReference Include="Svg.Controls.Skia.Avalonia" Version="12.2.0" />
     <PackageReference Include="TextMateSharp" Version="2.0.5" />
     <PackageReference Include="TextMateSharp.Grammars" Version="2.0.5" />
     <PackageReference Include="Velopack" Version="1.2.161" />
@@ -257,7 +261,6 @@
 
  <ItemGroup>
    <Folder Include="Assets\help\Content\en\reference\" />
-   <Folder Include="Models\Configuration\" />
  </ItemGroup>
 
  <ItemGroup>
